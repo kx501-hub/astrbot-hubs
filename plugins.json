@@ -1,4 +1,21 @@
 {
+  "astrbot_plugin_mcsmanager": {
+    "display_name": "MCSManager服务器管理插件",
+    "desc": "可以通过指令管理mcsmanager内实例的插件:主要功能:通过指令开/关/重启mcsm实例，实例详情，批量操作，文件管理，面板用户管理，节点管理，支持LLM自然语言调用",
+    "author": "星见雅（HSOS6）",
+    "repo": "https://github.com/kx501-hub/astrbot_plugin_mcsmanager",
+    "tags": [
+      "状态",
+      "状态监测",
+      "MCSM",
+      "AI操作"
+    ],
+    "social_link": "https://github.com/kx501-hub",
+    "stars": 0,
+    "version": "v26.10.3",
+    "updated_at": "2026-12-05T07:47:56Z",
+    "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_mcsmanager/main/logo.png"
+  },
   "astrbot_plugin_hook_toolkit": {
     "display_name": "Hook Toolkit",
     "desc": "Hook 补丁工具集，现能解决：插件命名、插件网络、子代理注册内置工具。",
@@ -95,23 +112,6 @@
     "version": "2.0.1",
     "updated_at": "2026-09-25T17:28:00Z",
     "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_uapi/main/logo.png"
-  },
-  "astrbot_plugin_mcsmanager": {
-    "display_name": "MCSManager服务器管理插件",
-    "desc": "可以通过指令管理mcsmanager内实例的插件:主要功能:通过指令开/关/重启mcsm实例，实例详情，批量操作，文件管理，面板用户管理，节点管理，支持LLM自然语言调用",
-    "author": "星见雅（HSOS6）",
-    "repo": "https://github.com/kx501-hub/astrbot_plugin_mcsmanager",
-    "tags": [
-      "状态",
-      "状态监测",
-      "MCSM",
-      "AI操作"
-    ],
-    "social_link": "https://github.com/kx501-hub",
-    "stars": 0,
-    "version": "v26.9.9",
-    "updated_at": "2026-09-21T11:22:21Z",
-    "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_mcsmanager/main/logo.png"
   },
   "astrbot_plugin_msgprocessor": {
     "display_name": "MsgProcessor",
