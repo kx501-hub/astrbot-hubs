@@ -1,4 +1,19 @@
 {
+  "astrbot_plugin_cmdbridge": {
+    "display_name": "CmdBridge",
+    "desc": "将白名单插件的指令桥接为 LLM 函数工具，供 Agent 自动调用。",
+    "author": "Kx501",
+    "repo": "https://github.com/kx501-hub/astrbot_plugin_cmdbridge",
+    "tags": [
+      "工具",
+      "指令"
+    ],
+    "social_link": "https://github.com/kx501-hub",
+    "stars": 0,
+    "version": "0.3.0",
+    "updated_at": "2026-12-26T05:00:44Z",
+    "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_cmdbridge/main/logo.png"
+  },
   "astrbot_plugin_msgprocessor": {
     "display_name": "MsgProcessor",
     "desc": "在 AstrBot 面板中组合条件和动作，改写 LLM 请求、注入上下文、清理或拆分回复，支持试运行。",
@@ -83,21 +98,6 @@
     "version": "v0.2.3",
     "updated_at": "2026-10-01T09:51:34Z",
     "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_festival_greeter/main/logo.png"
-  },
-  "astrbot_plugin_cmdbridge": {
-    "display_name": "CmdBridge",
-    "desc": "将白名单插件的指令桥接为 LLM 函数工具，供 Agent 自动调用。",
-    "author": "Kx501",
-    "repo": "https://github.com/kx501-hub/astrbot_plugin_cmdbridge",
-    "tags": [
-      "工具",
-      "指令"
-    ],
-    "social_link": "https://github.com/kx501-hub",
-    "stars": 0,
-    "version": "0.2.0",
-    "updated_at": "2026-09-26T06:53:41Z",
-    "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_cmdbridge/main/logo.png"
   },
   "astrbot_plugin_apidog": {
     "display_name": "ApiDog",
