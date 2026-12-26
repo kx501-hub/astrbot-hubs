@@ -1,4 +1,18 @@
 {
+  "astrbot_plugin_msgprocessor": {
+    "display_name": "MsgProcessor",
+    "desc": "在 AstrBot 面板中组合条件和动作，改写 LLM 请求、注入上下文、清理或拆分回复，支持试运行。",
+    "author": "Kx501",
+    "repo": "https://github.com/kx501-hub/astrbot_plugin_msgprocessor",
+    "tags": [
+      "文本处理"
+    ],
+    "social_link": "https://github.com/kx501-hub",
+    "stars": 0,
+    "version": "2.0.0",
+    "updated_at": "2026-12-26T04:25:21Z",
+    "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_msgprocessor/main/logo.png"
+  },
   "astrbot_plugin_mcsmanager": {
     "display_name": "MCSManager服务器管理插件",
     "desc": "可以通过指令管理mcsmanager内实例的插件:主要功能:通过指令开/关/重启mcsm实例，实例详情，批量操作，文件管理，面板用户管理，节点管理，支持LLM自然语言调用",
@@ -112,20 +126,6 @@
     "version": "2.0.1",
     "updated_at": "2026-09-25T17:28:00Z",
     "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_uapi/main/logo.png"
-  },
-  "astrbot_plugin_msgprocessor": {
-    "display_name": "MsgProcessor",
-    "desc": "消息处理器，用于对消息进行多种个性化处理，支持网页配置。",
-    "author": "Kx501",
-    "repo": "https://github.com/kx501-hub/astrbot_plugin_msgprocessor",
-    "tags": [
-      "文本处理"
-    ],
-    "social_link": "https://github.com/Kx501",
-    "stars": 0,
-    "version": "1.5.0",
-    "updated_at": "2026-09-21T09:11:54Z",
-    "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_msgprocessor/main/logo.png"
   },
   "astrbot_plugin_media_api": {
     "display_name": "api媒体资源获取",
