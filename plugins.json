@@ -1,4 +1,16 @@
 {
+  "astrbot_plugin_uapi": {
+    "display_name": "Many APIs (UAPI)",
+    "desc": "本插件封装了 uapis.cn 平台提供的 100+ 免费 API 接口，\n涵盖天气查询、IP定位、翻译、热榜、二维码生成、OCR识别、\nMinecraft查询、B站信息、GitHub查询、文本处理、图片处理等多种功能。\n\n支持两种使用方式：\n1. 指令调用：通过 /uapi 指令直接调用任意 API\n2. LLM Tool：将全部可用 API（~90+个）注册为 LLM 可调用的 Function Tool\n",
+    "author": "Kx501",
+    "repo": "https://github.com/kx501-hub/astrbot_plugin_uapi",
+    "tags": [],
+    "social_link": "https://github.com/kx501-hub",
+    "stars": 0,
+    "version": "2.1.0",
+    "updated_at": "2026-12-26T05:00:59Z",
+    "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_uapi/main/logo.png"
+  },
   "astrbot_plugin_cmdbridge": {
     "display_name": "CmdBridge",
     "desc": "将白名单插件的指令桥接为 LLM 函数工具，供 Agent 自动调用。",
@@ -114,18 +126,6 @@
     "version": "1.6.0",
     "updated_at": "2026-09-26T04:56:31Z",
     "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_apidog/main/logo.png"
-  },
-  "astrbot_plugin_uapi": {
-    "display_name": "Many APIs (UAPI)",
-    "desc": "本插件封装了 uapis.cn 平台提供的 100+ 免费 API 接口，\n涵盖天气查询、IP定位、翻译、热榜、二维码生成、OCR识别、\nMinecraft查询、B站信息、GitHub查询、文本处理、图片处理等多种功能。\n\n支持两种使用方式：\n1. 指令调用：通过 /uapi 指令直接调用任意 API\n2. LLM Tool：将全部可用 API（~90+个）注册为 LLM 可调用的 Function Tool\n",
-    "author": "ナヒーダ",
-    "repo": "https://github.com/kx501-hub/astrbot_plugin_uapi",
-    "tags": [],
-    "social_link": "https://github.com/kx501-hub",
-    "stars": 0,
-    "version": "2.0.1",
-    "updated_at": "2026-09-25T17:28:00Z",
-    "logo": "https://raw.githubusercontent.com/kx501-hub/astrbot_plugin_uapi/main/logo.png"
   },
   "astrbot_plugin_media_api": {
     "display_name": "api媒体资源获取",
